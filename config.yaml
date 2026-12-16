@@ -16,7 +16,7 @@ dataset:
 model:
   dino_backbone: "dinov2_vitl14"
   freeze_dino: true
-  pool_grid: 8
+  pool_grid: 12
   d_model: 1024
   n_mamba_layers: 8
   n_decoder_layers: 4
@@ -30,13 +30,13 @@ model:
   freeze_stage_classifier: true
 
 training:
-  batch_size: 16          # Increase to 32 or 64 on higher-VRAM GPUs (24GB-80GB)
+  batch_size: 16          # Fits RTX 5090 (32GB) with pool_grid=12; use 32 with pool_grid=8
   grad_accum_steps: 4     # batch_size * grad_accum_steps = 64 effective batch
   max_steps: 20000
   learning_rate: 2.0e-4
   weight_decay: 1.0e-4
   warmup_steps: 1000
   grad_clip: 1.0
-  num_workers: 4
+  num_workers: 8
   pin_memory: true
   save_every_steps: 500

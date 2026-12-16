@@ -42,6 +42,10 @@ def remap_manifest_entries(
             candidate = cache_root / lat_p.name
             if candidate.exists():
                 item["latent_file"] = str(candidate)
+        if not Path(item["h5_path"]).exists():
+            raise FileNotFoundError(f"HDF5 episode not found: {item['h5_path']} (pass --data-dir)")
+        if not Path(item["latent_file"]).exists():
+            raise FileNotFoundError(f"Stage latent file not found: {item['latent_file']} (pass --stage-cache-dir)")
         remapped.append(item)
     return remapped
 

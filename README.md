@@ -15,7 +15,17 @@ wandb login
 
 Copy your dataset (`Roco_ChamberTask/`) and precomputed `stage_latent_cache/` to the new PC. `dataset_hdf5.py` automatically remaps paths inside `manifest.json` using `--data-dir` and `--stage-cache-dir`.
 
-## 2. Stage-Wise Training Commands
+## 2. One-Command RTX 5090 Launch (`train_5090.sh`)
+```bash
+# Train Stage 1 (default):
+DATA_DIR=/path/to/Roco_ChamberTask STAGE_CACHE_DIR=/path/to/stage_latent_cache bash train_5090.sh 1
+
+# Or place Roco_ChamberTask/ and stage_latent_cache/ inside this repo (or $HOME/) and simply run:
+bash train_5090.sh 1
+```
+*(Pass `0`..`5` for a specific stage, or `-1` for all stages. Also accepts `INIT_CHECKPOINT=/path/to/ckpt.pt`, `POOL_GRID=12`, `BATCH_SIZE=16`, `GRAD_ACCUM=4`, `MAX_STEPS=20000`.)*
+
+## 3. Manual Stage-Wise Training Commands
 
 ### Train a specific stage (e.g., Stage 1) on a 24GB–80GB GPU
 ```bash

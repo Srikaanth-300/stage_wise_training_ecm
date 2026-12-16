@@ -13,7 +13,7 @@ from typing import Any, Dict, Optional
 
 import torch
 import torch.nn.functional as F
-from torch.utils.data import DataLoader
+from torch.utils.data import DataLoader, WeightedRandomSampler
 from tqdm import tqdm
 import yaml
 
@@ -117,6 +117,7 @@ def main() -> None:
     parser.add_argument("--sample-stride", type=int, default=3)
     parser.add_argument("--state-noise-std", type=float, default=0.02)
     parser.add_argument("--no-augment", action="store_true")
+    parser.add_argument("--balance-stages", action="store_true", help="Balance sampling equally across all 6 stages when stage_id=-1")
     parser.add_argument("--early-stop-patience", type=int, default=4)
     parser.add_argument("--early-stop-min-delta", type=float, default=1e-4)
     parser.add_argument("--wandb-project", type=str, default="ecm2027-robomamba-stagewise")
@@ -174,16 +175,29 @@ def main() -> None:
     if len(train_ds) == 0 or len(val_ds) == 0:
         raise RuntimeError(f"No frames found for stage_id={args.stage_id}")
 
-    train_loader = DataLoader(
-        train_ds, batch_size=batch_size, shuffle=True, num_workers=num_workers,
-        pin_memory=bool(tcfg["pin_memory"]), persistent_workers=(num_workers > 0), drop_last=True,
-    )
+    if args.balance_stages and args.stage_id < 0:
+        stage_ids = [int(train_ds.latents[ep_idx]["stage_probs"][t].argmax().item()) for ep_idx, t in train_ds.samples]
+        counts = [max(1, stage_ids.count(s)) for s in range(int(mcfg["num_stages"]))]
+        weights = torch.tensor([1.0 / counts[s] for s in stage_ids], dtype=torch.double)
+        sampler = WeightedRandomSampler(weights, num_samples=len(weights), replacement=True)
+        print(f"[{stage_tag}] Stage-balanced sampling enabled | counts={counts}", flush=True)
+        train_loader = DataLoader(
+            train_ds, batch_size=batch_size, sampler=sampler, num_workers=num_workers,
+            pin_memory=bool(tcfg["pin_memory"]), persistent_workers=(num_workers > 0), drop_last=True,
+        )
+    else:
+        train_loader = DataLoader(
+            train_ds, batch_size=batch_size, shuffle=True, num_workers=num_workers,
+            pin_memory=bool(tcfg["pin_memory"]), persistent_workers=(num_workers > 0), drop_last=True,
+        )
     val_loader = DataLoader(
         val_ds, batch_size=batch_size, shuffle=False, num_workers=num_workers,
         pin_memory=bool(tcfg["pin_memory"]), persistent_workers=(num_workers > 0),
     )
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    if device.type == "cuda":
+        torch.set_float32_matmul_precision("high")
     amp_dtype = torch.bfloat16 if (device.type == "cuda" and torch.cuda.is_bf16_supported()) else torch.float32
 
     model = FusedStageRoboMambaACTPolicy(
@@ -352,6 +366,25 @@ def main() -> None:
                             val_l1s.append(float(F.l1_loss(pred_act, v_act).item()))
                     mean_val_l1 = sum(val_l1s) / max(1, len(val_l1s))
                     tqdm.write(f"Step {global_step:06d}/{max_steps} (ep {epoch}, {time.time()-t0:.1f}s) | val_raw_l1={mean_val_l1:.4f}")
+                    val_row = {
+                        "step": global_step, "epoch": epoch,
+                        "train_total_loss": round(float(lstats["total"]), 6),
+                        "train_l1_loss": round(float(lstats["l1"]), 6),
+                        "train_l1_xyz": round(float(lstats["l1_xyz"]), 6),
+                        "train_l1_quat": round(float(lstats["l1_quat"]), 6),
+                        "train_l1_grip": round(float(lstats["l1_grip"]), 6),
+                        "train_l1_base": round(float(lstats["l1_base"]), 6),
+                        "train_kl_loss": round(float(lstats["kl"]), 6),
+                        "lr": float(scheduler.get_last_lr()[0]),
+                        "val_raw_l1": round(float(mean_val_l1), 6),
+                        "gpu_mem_alloc_mb": round(float(torch.cuda.memory_allocated(device) / (1024 ** 2)), 1) if device.type == "cuda" else 0.0,
+                        "gpu_mem_reserved_mb": round(float(torch.cuda.memory_reserved(device) / (1024 ** 2)), 1) if device.type == "cuda" else 0.0,
+                        "gpu_util_pct": round(_safe_gpu_util(device), 1),
+                    }
+                    with open(jsonl_log_path, "a") as jf:
+                        jf.write(json.dumps(val_row) + "\n")
+                    with open(csv_log_path, "a", newline="") as cf:
+                        csv.DictWriter(cf, fieldnames=csv_fields).writerow(val_row)
                     if wandb_run is not None:
                         wandb_run.log({"val/raw_l1": float(mean_val_l1), "val/best_raw_l1": min(best_val_l1, mean_val_l1)}, step=global_step)
                     ckpt = {"global_step": global_step, "epoch": epoch, "model_state_dict": model.state_dict(), "config": cfg, "val_raw_l1": mean_val_l1}
