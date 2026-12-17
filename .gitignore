@@ -2,9 +2,9 @@ __pycache__/
 *.py[cod]
 *$py.class
 checkpoints/
-stage_latent_cache/
 wandb/
 *.pt
+!stage_latent_cache/*.pt
 *.pt.tmp
 *.npy
 *.csv
