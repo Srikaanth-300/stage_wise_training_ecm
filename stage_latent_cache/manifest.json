@@ -1,0 +1,2167 @@
+{
+  "episodes": [
+    {
+      "episode_id": "batch1__ChamberServiceTask_1793172869923601",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch1/ChamberServiceTask_1793172869923601/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch1__ChamberServiceTask_1793172869923601_latents.pt",
+      "num_frames": 7032,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch1__ChamberServiceTask_1793175080863674",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch1/ChamberServiceTask_1793175080863674/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch1__ChamberServiceTask_1793175080863674_latents.pt",
+      "num_frames": 4439,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch1__ChamberServiceTask_1793175157576554",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch1/ChamberServiceTask_1793175157576554/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch1__ChamberServiceTask_1793175157576554_latents.pt",
+      "num_frames": 4709,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch1__ChamberServiceTask_1793176527274845",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch1/ChamberServiceTask_1793176527274845/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch1__ChamberServiceTask_1793176527274845_latents.pt",
+      "num_frames": 4492,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch1__ChamberServiceTask_1793177582078187",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch1/ChamberServiceTask_1793177582078187/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch1__ChamberServiceTask_1793177582078187_latents.pt",
+      "num_frames": 4432,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch1__ChamberServiceTask_1793177661394734",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch1/ChamberServiceTask_1793177661394734/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch1__ChamberServiceTask_1793177661394734_latents.pt",
+      "num_frames": 6728,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch1__ChamberServiceTask_1793177815848199",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch1/ChamberServiceTask_1793177815848199/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch1__ChamberServiceTask_1793177815848199_latents.pt",
+      "num_frames": 3526,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch1__ChamberServiceTask_1793178239402538",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch1/ChamberServiceTask_1793178239402538/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch1__ChamberServiceTask_1793178239402538_latents.pt",
+      "num_frames": 5593,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch1__ChamberServiceTask_1793179122499631",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch1/ChamberServiceTask_1793179122499631/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch1__ChamberServiceTask_1793179122499631_latents.pt",
+      "num_frames": 5215,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794202285464309",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794202285464309/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794202285464309_latents.pt",
+      "num_frames": 4212,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794204023108743",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794204023108743/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794204023108743_latents.pt",
+      "num_frames": 5263,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794204992077781",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794204992077781/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794204992077781_latents.pt",
+      "num_frames": 5725,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794205552343463",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794205552343463/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794205552343463_latents.pt",
+      "num_frames": 5028,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794208988284969",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794208988284969/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794208988284969_latents.pt",
+      "num_frames": 4675,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794209069349263",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794209069349263/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794209069349263_latents.pt",
+      "num_frames": 4168,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794210683805933",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794210683805933/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794210683805933_latents.pt",
+      "num_frames": 5971,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794211200562086",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794211200562086/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794211200562086_latents.pt",
+      "num_frames": 5068,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794212145067246",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794212145067246/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794212145067246_latents.pt",
+      "num_frames": 5696,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794214592950205",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794214592950205/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794214592950205_latents.pt",
+      "num_frames": 5729,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794214858809356",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794214858809356/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794214858809356_latents.pt",
+      "num_frames": 6075,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794216696243970",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794216696243970/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794216696243970_latents.pt",
+      "num_frames": 5844,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794219175475394",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794219175475394/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794219175475394_latents.pt",
+      "num_frames": 4042,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794277039682579",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794277039682579/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794277039682579_latents.pt",
+      "num_frames": 5976,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794277082298234",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794277082298234/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794277082298234_latents.pt",
+      "num_frames": 3425,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794277343673186",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794277343673186/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794277343673186_latents.pt",
+      "num_frames": 5202,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794277691733626",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794277691733626/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794277691733626_latents.pt",
+      "num_frames": 5200,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794277869058683",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794277869058683/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794277869058683_latents.pt",
+      "num_frames": 3898,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794281089980463",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794281089980463/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794281089980463_latents.pt",
+      "num_frames": 4737,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794281740294001",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794281740294001/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794281740294001_latents.pt",
+      "num_frames": 5785,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794281807855161",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794281807855161/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794281807855161_latents.pt",
+      "num_frames": 4702,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794281829958754",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794281829958754/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794281829958754_latents.pt",
+      "num_frames": 4941,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794286864889501",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794286864889501/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794286864889501_latents.pt",
+      "num_frames": 4290,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794287595072475",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794287595072475/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794287595072475_latents.pt",
+      "num_frames": 3831,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794288210261027",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794288210261027/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794288210261027_latents.pt",
+      "num_frames": 4498,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794288352189069",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794288352189069/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794288352189069_latents.pt",
+      "num_frames": 4766,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794290446606914",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794290446606914/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794290446606914_latents.pt",
+      "num_frames": 4641,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794290623151560",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794290623151560/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794290623151560_latents.pt",
+      "num_frames": 4158,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794291732731602",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794291732731602/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794291732731602_latents.pt",
+      "num_frames": 4377,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794292515359408",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794292515359408/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794292515359408_latents.pt",
+      "num_frames": 4312,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794294682399724",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794294682399724/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794294682399724_latents.pt",
+      "num_frames": 3821,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794296793396060",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794296793396060/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794296793396060_latents.pt",
+      "num_frames": 4791,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794296970787323",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794296970787323/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794296970787323_latents.pt",
+      "num_frames": 4833,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794297691635907",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794297691635907/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794297691635907_latents.pt",
+      "num_frames": 3694,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794299540765720",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794299540765720/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794299540765720_latents.pt",
+      "num_frames": 4660,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794301119660333",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794301119660333/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794301119660333_latents.pt",
+      "num_frames": 4234,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794301431673116",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794301431673116/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794301431673116_latents.pt",
+      "num_frames": 4260,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794302560294676",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794302560294676/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794302560294676_latents.pt",
+      "num_frames": 5192,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794305501812855",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794305501812855/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794305501812855_latents.pt",
+      "num_frames": 3868,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794306072163115",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794306072163115/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794306072163115_latents.pt",
+      "num_frames": 3725,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794306279090421",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794306279090421/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794306279090421_latents.pt",
+      "num_frames": 3902,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794306981764906",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794306981764906/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794306981764906_latents.pt",
+      "num_frames": 4273,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794363177298330",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794363177298330/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794363177298330_latents.pt",
+      "num_frames": 4561,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794363207896405",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794363207896405/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794363207896405_latents.pt",
+      "num_frames": 4608,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794363321423561",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794363321423561/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794363321423561_latents.pt",
+      "num_frames": 6178,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794363346767177",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794363346767177/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794363346767177_latents.pt",
+      "num_frames": 4204,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794363504196406",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794363504196406/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794363504196406_latents.pt",
+      "num_frames": 6001,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794364854685215",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794364854685215/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794364854685215_latents.pt",
+      "num_frames": 4070,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794367564292946",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794367564292946/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794367564292946_latents.pt",
+      "num_frames": 4636,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794367631961648",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794367631961648/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794367631961648_latents.pt",
+      "num_frames": 4541,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794367936777136",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794367936777136/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794367936777136_latents.pt",
+      "num_frames": 5534,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794368167743476",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794368167743476/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794368167743476_latents.pt",
+      "num_frames": 5083,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794368314254392",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794368314254392/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794368314254392_latents.pt",
+      "num_frames": 6252,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794373259065352",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794373259065352/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794373259065352_latents.pt",
+      "num_frames": 4518,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794373467921396",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794373467921396/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794373467921396_latents.pt",
+      "num_frames": 4295,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794373985818180",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794373985818180/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794373985818180_latents.pt",
+      "num_frames": 5427,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794374301715323",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794374301715323/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794374301715323_latents.pt",
+      "num_frames": 4460,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794374583528568",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794374583528568/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794374583528568_latents.pt",
+      "num_frames": 5249,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794374818562627",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794374818562627/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794374818562627_latents.pt",
+      "num_frames": 5522,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794375779034813",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794375779034813/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794375779034813_latents.pt",
+      "num_frames": 5449,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794376285749060",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794376285749060/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794376285749060_latents.pt",
+      "num_frames": 5277,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794376524297566",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794376524297566/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794376524297566_latents.pt",
+      "num_frames": 4220,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794376839199220",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794376839199220/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794376839199220_latents.pt",
+      "num_frames": 6067,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794377566761572",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794377566761572/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794377566761572_latents.pt",
+      "num_frames": 4716,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794377691597368",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794377691597368/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794377691597368_latents.pt",
+      "num_frames": 5811,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794377978047529",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794377978047529/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794377978047529_latents.pt",
+      "num_frames": 3891,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794380412639978",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794380412639978/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794380412639978_latents.pt",
+      "num_frames": 4348,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794380798626681",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794380798626681/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794380798626681_latents.pt",
+      "num_frames": 7258,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794381112676331",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794381112676331/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794381112676331_latents.pt",
+      "num_frames": 4064,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794382386677685",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794382386677685/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794382386677685_latents.pt",
+      "num_frames": 5965,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794382767065476",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794382767065476/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794382767065476_latents.pt",
+      "num_frames": 5271,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794382971867765",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794382971867765/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794382971867765_latents.pt",
+      "num_frames": 4226,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794385408971570",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794385408971570/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794385408971570_latents.pt",
+      "num_frames": 5406,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794385929510095",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794385929510095/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794385929510095_latents.pt",
+      "num_frames": 6221,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794385993055810",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794385993055810/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794385993055810_latents.pt",
+      "num_frames": 4318,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794386460744935",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794386460744935/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794386460744935_latents.pt",
+      "num_frames": 4587,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794387009140094",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794387009140094/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794387009140094_latents.pt",
+      "num_frames": 5908,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794387344649099",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794387344649099/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794387344649099_latents.pt",
+      "num_frames": 3541,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794387931149530",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794387931149530/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794387931149530_latents.pt",
+      "num_frames": 3703,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794388884208542",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794388884208542/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794388884208542_latents.pt",
+      "num_frames": 3762,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794389524683973",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794389524683973/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794389524683973_latents.pt",
+      "num_frames": 4112,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794391703961060",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794391703961060/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794391703961060_latents.pt",
+      "num_frames": 4688,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794391712305452",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794391712305452/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794391712305452_latents.pt",
+      "num_frames": 4357,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794391903160911",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794391903160911/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794391903160911_latents.pt",
+      "num_frames": 4264,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794392209215022",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794392209215022/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794392209215022_latents.pt",
+      "num_frames": 5823,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794392303746675",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794392303746675/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794392303746675_latents.pt",
+      "num_frames": 6814,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794392503964800",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794392503964800/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794392503964800_latents.pt",
+      "num_frames": 3306,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794392509207642",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794392509207642/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794392509207642_latents.pt",
+      "num_frames": 4375,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794392905385491",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794392905385491/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794392905385491_latents.pt",
+      "num_frames": 3726,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794449667181672",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794449667181672/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794449667181672_latents.pt",
+      "num_frames": 4339,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794449768196614",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794449768196614/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794449768196614_latents.pt",
+      "num_frames": 5112,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794449824640512",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794449824640512/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794449824640512_latents.pt",
+      "num_frames": 5445,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794449828075564",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794449828075564/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794449828075564_latents.pt",
+      "num_frames": 4380,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794449861938610",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794449861938610/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794449861938610_latents.pt",
+      "num_frames": 4170,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794450076929708",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794450076929708/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794450076929708_latents.pt",
+      "num_frames": 5870,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794450397337634",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794450397337634/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794450397337634_latents.pt",
+      "num_frames": 4512,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794450659522426",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794450659522426/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794450659522426_latents.pt",
+      "num_frames": 4850,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794451114707949",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794451114707949/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794451114707949_latents.pt",
+      "num_frames": 4805,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794451211574669",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794451211574669/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794451211574669_latents.pt",
+      "num_frames": 4653,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794451540235309",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794451540235309/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794451540235309_latents.pt",
+      "num_frames": 4623,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794452941152270",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794452941152270/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794452941152270_latents.pt",
+      "num_frames": 3850,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794453087556403",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794453087556403/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794453087556403_latents.pt",
+      "num_frames": 4219,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794453241549054",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794453241549054/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794453241549054_latents.pt",
+      "num_frames": 5009,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794453453155383",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794453453155383/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794453453155383_latents.pt",
+      "num_frames": 6758,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794453669998249",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794453669998249/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794453669998249_latents.pt",
+      "num_frames": 3994,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794454757743206",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794454757743206/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794454757743206_latents.pt",
+      "num_frames": 4184,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794459640603992",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794459640603992/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794459640603992_latents.pt",
+      "num_frames": 4053,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794461110938088",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794461110938088/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794461110938088_latents.pt",
+      "num_frames": 4991,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794461149970710",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794461149970710/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794461149970710_latents.pt",
+      "num_frames": 3575,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794461420313046",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794461420313046/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794461420313046_latents.pt",
+      "num_frames": 3526,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794461676398536",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794461676398536/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794461676398536_latents.pt",
+      "num_frames": 5125,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794461753794595",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794461753794595/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794461753794595_latents.pt",
+      "num_frames": 5215,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794461839555945",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794461839555945/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794461839555945_latents.pt",
+      "num_frames": 6887,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794462123488389",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794462123488389/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794462123488389_latents.pt",
+      "num_frames": 4868,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794462525488325",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794462525488325/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794462525488325_latents.pt",
+      "num_frames": 4548,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794463259535012",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794463259535012/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794463259535012_latents.pt",
+      "num_frames": 4809,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794463339818643",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794463339818643/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794463339818643_latents.pt",
+      "num_frames": 4013,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794463701981203",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794463701981203/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794463701981203_latents.pt",
+      "num_frames": 3974,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794464452528427",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794464452528427/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794464452528427_latents.pt",
+      "num_frames": 5343,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794464963577968",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794464963577968/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794464963577968_latents.pt",
+      "num_frames": 4282,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794466866752457",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794466866752457/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794466866752457_latents.pt",
+      "num_frames": 3561,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794467040301700",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794467040301700/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794467040301700_latents.pt",
+      "num_frames": 5118,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794467272037896",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794467272037896/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794467272037896_latents.pt",
+      "num_frames": 5134,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794467457531334",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794467457531334/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794467457531334_latents.pt",
+      "num_frames": 5596,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794467945026605",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794467945026605/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794467945026605_latents.pt",
+      "num_frames": 4752,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794468302258365",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794468302258365/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794468302258365_latents.pt",
+      "num_frames": 4341,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794470045491489",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794470045491489/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794470045491489_latents.pt",
+      "num_frames": 5453,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794470148294833",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794470148294833/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794470148294833_latents.pt",
+      "num_frames": 6476,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794470464460521",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794470464460521/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794470464460521_latents.pt",
+      "num_frames": 4183,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794471027225173",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794471027225173/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794471027225173_latents.pt",
+      "num_frames": 5926,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794471319874322",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794471319874322/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794471319874322_latents.pt",
+      "num_frames": 4122,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794471356557630",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794471356557630/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794471356557630_latents.pt",
+      "num_frames": 3618,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794472437449604",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794472437449604/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794472437449604_latents.pt",
+      "num_frames": 4258,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794473173758551",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794473173758551/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794473173758551_latents.pt",
+      "num_frames": 5852,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794473252171600",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794473252171600/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794473252171600_latents.pt",
+      "num_frames": 6208,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794473815487333",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794473815487333/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794473815487333_latents.pt",
+      "num_frames": 3469,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794474035968963",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794474035968963/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794474035968963_latents.pt",
+      "num_frames": 4357,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794474191551964",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794474191551964/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794474191551964_latents.pt",
+      "num_frames": 6067,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794475161591017",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794475161591017/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794475161591017_latents.pt",
+      "num_frames": 4300,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794476088649943",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794476088649943/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794476088649943_latents.pt",
+      "num_frames": 3673,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794476417881565",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794476417881565/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794476417881565_latents.pt",
+      "num_frames": 4019,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794477790828907",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794477790828907/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794477790828907_latents.pt",
+      "num_frames": 4129,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794478039109718",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794478039109718/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794478039109718_latents.pt",
+      "num_frames": 5299,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794478374576988",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794478374576988/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794478374576988_latents.pt",
+      "num_frames": 5820,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794478762286089",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794478762286089/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794478762286089_latents.pt",
+      "num_frames": 4533,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794479797565837",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794479797565837/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794479797565837_latents.pt",
+      "num_frames": 5219,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794480106458132",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794480106458132/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794480106458132_latents.pt",
+      "num_frames": 2953,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794536170265298",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794536170265298/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794536170265298_latents.pt",
+      "num_frames": 3685,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794536217385732",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794536217385732/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794536217385732_latents.pt",
+      "num_frames": 5202,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794536534388682",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794536534388682/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794536534388682_latents.pt",
+      "num_frames": 5003,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794536605122318",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794536605122318/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794536605122318_latents.pt",
+      "num_frames": 5617,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794536722900876",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794536722900876/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794536722900876_latents.pt",
+      "num_frames": 4755,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794537068022718",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794537068022718/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794537068022718_latents.pt",
+      "num_frames": 8178,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794537622226352",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794537622226352/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794537622226352_latents.pt",
+      "num_frames": 3607,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794537826138880",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794537826138880/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794537826138880_latents.pt",
+      "num_frames": 6558,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794538869120498",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794538869120498/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794538869120498_latents.pt",
+      "num_frames": 5303,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794539083054200",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794539083054200/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794539083054200_latents.pt",
+      "num_frames": 6304,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794539138460867",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794539138460867/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794539138460867_latents.pt",
+      "num_frames": 5560,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794539486726120",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794539486726120/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794539486726120_latents.pt",
+      "num_frames": 3516,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794539512366782",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794539512366782/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794539512366782_latents.pt",
+      "num_frames": 4470,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794539934478568",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794539934478568/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794539934478568_latents.pt",
+      "num_frames": 3953,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794540413960914",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794540413960914/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794540413960914_latents.pt",
+      "num_frames": 3559,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794540865302430",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794540865302430/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794540865302430_latents.pt",
+      "num_frames": 5806,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794541271646109",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794541271646109/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794541271646109_latents.pt",
+      "num_frames": 3994,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794541434606286",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794541434606286/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794541434606286_latents.pt",
+      "num_frames": 5977,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794546074838825",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794546074838825/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794546074838825_latents.pt",
+      "num_frames": 3739,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794547003967538",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794547003967538/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794547003967538_latents.pt",
+      "num_frames": 5862,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794547135853848",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794547135853848/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794547135853848_latents.pt",
+      "num_frames": 3812,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794547486063556",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794547486063556/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794547486063556_latents.pt",
+      "num_frames": 3686,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794548967266832",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794548967266832/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794548967266832_latents.pt",
+      "num_frames": 5039,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794549123453820",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794549123453820/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794549123453820_latents.pt",
+      "num_frames": 4179,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794549577115044",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794549577115044/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794549577115044_latents.pt",
+      "num_frames": 4712,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794550751787670",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794550751787670/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794550751787670_latents.pt",
+      "num_frames": 4396,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794551613158650",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794551613158650/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794551613158650_latents.pt",
+      "num_frames": 3866,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794552988083905",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794552988083905/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794552988083905_latents.pt",
+      "num_frames": 4250,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794553221460874",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794553221460874/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794553221460874_latents.pt",
+      "num_frames": 4599,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794553804582186",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794553804582186/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794553804582186_latents.pt",
+      "num_frames": 3892,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794555176888036",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794555176888036/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794555176888036_latents.pt",
+      "num_frames": 4697,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794557039551722",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794557039551722/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794557039551722_latents.pt",
+      "num_frames": 4012,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794557367752678",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794557367752678/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794557367752678_latents.pt",
+      "num_frames": 4793,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794557727169655",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794557727169655/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794557727169655_latents.pt",
+      "num_frames": 3381,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794563031536954",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794563031536954/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794563031536954_latents.pt",
+      "num_frames": 4138,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794563256251968",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794563256251968/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794563256251968_latents.pt",
+      "num_frames": 4676,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794563683850237",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794563683850237/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794563683850237_latents.pt",
+      "num_frames": 3815,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794565001732025",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794565001732025/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794565001732025_latents.pt",
+      "num_frames": 4787,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794565079757539",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794565079757539/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794565079757539_latents.pt",
+      "num_frames": 3867,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794795695761738",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794795695761738/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794795695761738_latents.pt",
+      "num_frames": 4613,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794795723067301",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794795723067301/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794795723067301_latents.pt",
+      "num_frames": 6399,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794795748055302",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794795748055302/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794795748055302_latents.pt",
+      "num_frames": 3753,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794795931677498",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794795931677498/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794795931677498_latents.pt",
+      "num_frames": 3896,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794796637359770",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794796637359770/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794796637359770_latents.pt",
+      "num_frames": 4055,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794796828634038",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794796828634038/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794796828634038_latents.pt",
+      "num_frames": 5880,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794797370458576",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794797370458576/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794797370458576_latents.pt",
+      "num_frames": 4251,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794797556053640",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794797556053640/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794797556053640_latents.pt",
+      "num_frames": 5228,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794799041928100",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794799041928100/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794799041928100_latents.pt",
+      "num_frames": 3696,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794799556030987",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794799556030987/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794799556030987_latents.pt",
+      "num_frames": 3384,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794799660697262",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794799660697262/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794799660697262_latents.pt",
+      "num_frames": 4462,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794799783560520",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794799783560520/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794799783560520_latents.pt",
+      "num_frames": 3439,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794800500598884",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794800500598884/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794800500598884_latents.pt",
+      "num_frames": 4525,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794805236156081",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794805236156081/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794805236156081_latents.pt",
+      "num_frames": 3468,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794805987096086",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794805987096086/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794805987096086_latents.pt",
+      "num_frames": 4367,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794806160727450",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794806160727450/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794806160727450_latents.pt",
+      "num_frames": 4821,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794806818648979",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794806818648979/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794806818648979_latents.pt",
+      "num_frames": 5746,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794809052752947",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794809052752947/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794809052752947_latents.pt",
+      "num_frames": 3856,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794809106456156",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794809106456156/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794809106456156_latents.pt",
+      "num_frames": 3758,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794809394887851",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794809394887851/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794809394887851_latents.pt",
+      "num_frames": 5452,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794810682624854",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794810682624854/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794810682624854_latents.pt",
+      "num_frames": 4208,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794810751718352",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794810751718352/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794810751718352_latents.pt",
+      "num_frames": 4587,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794812057429147",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794812057429147/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794812057429147_latents.pt",
+      "num_frames": 4583,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794812468681500",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794812468681500/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794812468681500_latents.pt",
+      "num_frames": 3893,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794812719724453",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794812719724453/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794812719724453_latents.pt",
+      "num_frames": 5905,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794812975298082",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794812975298082/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794812975298082_latents.pt",
+      "num_frames": 3821,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794813048426286",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794813048426286/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794813048426286_latents.pt",
+      "num_frames": 6180,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794815979426339",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794815979426339/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794815979426339_latents.pt",
+      "num_frames": 3803,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794816866007933",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794816866007933/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794816866007933_latents.pt",
+      "num_frames": 3487,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794817398919244",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794817398919244/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794817398919244_latents.pt",
+      "num_frames": 5144,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794818545578119",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794818545578119/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794818545578119_latents.pt",
+      "num_frames": 4228,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794818824940645",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794818824940645/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794818824940645_latents.pt",
+      "num_frames": 3855,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794819008521627",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794819008521627/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794819008521627_latents.pt",
+      "num_frames": 4578,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794819426770164",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794819426770164/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794819426770164_latents.pt",
+      "num_frames": 3508,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794819919307471",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794819919307471/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794819919307471_latents.pt",
+      "num_frames": 5532,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794820943359859",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794820943359859/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794820943359859_latents.pt",
+      "num_frames": 4395,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794820977613207",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794820977613207/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794820977613207_latents.pt",
+      "num_frames": 3944,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794821512648695",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794821512648695/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794821512648695_latents.pt",
+      "num_frames": 4494,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794822219293125",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794822219293125/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794822219293125_latents.pt",
+      "num_frames": 4111,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794823390432597",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794823390432597/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794823390432597_latents.pt",
+      "num_frames": 4646,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794824106317664",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794824106317664/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794824106317664_latents.pt",
+      "num_frames": 4005,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794824382339200",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794824382339200/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794824382339200_latents.pt",
+      "num_frames": 3834,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794826874676277",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794826874676277/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794826874676277_latents.pt",
+      "num_frames": 4188,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794881658864084",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794881658864084/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794881658864084_latents.pt",
+      "num_frames": 3897,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794881777071827",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794881777071827/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794881777071827_latents.pt",
+      "num_frames": 5109,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794882159748502",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794882159748502/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794882159748502_latents.pt",
+      "num_frames": 5879,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794882383327254",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794882383327254/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794882383327254_latents.pt",
+      "num_frames": 4460,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794882617066509",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794882617066509/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794882617066509_latents.pt",
+      "num_frames": 4506,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794882652136402",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794882652136402/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794882652136402_latents.pt",
+      "num_frames": 3752,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794883077768578",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794883077768578/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794883077768578_latents.pt",
+      "num_frames": 3574,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794883285530441",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794883285530441/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794883285530441_latents.pt",
+      "num_frames": 4899,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794883501612898",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794883501612898/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794883501612898_latents.pt",
+      "num_frames": 6195,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794884281715869",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794884281715869/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794884281715869_latents.pt",
+      "num_frames": 4062,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794884422572894",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794884422572894/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794884422572894_latents.pt",
+      "num_frames": 4955,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794885474173212",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794885474173212/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794885474173212_latents.pt",
+      "num_frames": 4123,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794885571959426",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794885571959426/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794885571959426_latents.pt",
+      "num_frames": 4672,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794885625643856",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794885625643856/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794885625643856_latents.pt",
+      "num_frames": 3785,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794885776511983",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794885776511983/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794885776511983_latents.pt",
+      "num_frames": 4443,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794886269650233",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794886269650233/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794886269650233_latents.pt",
+      "num_frames": 3442,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794891759479732",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794891759479732/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794891759479732_latents.pt",
+      "num_frames": 4328,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794892906262043",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794892906262043/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794892906262043_latents.pt",
+      "num_frames": 4747,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794894131179790",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794894131179790/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794894131179790_latents.pt",
+      "num_frames": 4427,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794894596746797",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794894596746797/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794894596746797_latents.pt",
+      "num_frames": 4229,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794894615934346",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794894615934346/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794894615934346_latents.pt",
+      "num_frames": 5217,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794895278219003",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794895278219003/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794895278219003_latents.pt",
+      "num_frames": 5390,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794895606764817",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794895606764817/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794895606764817_latents.pt",
+      "num_frames": 4403,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794895663053966",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794895663053966/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794895663053966_latents.pt",
+      "num_frames": 4141,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794896002772031",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794896002772031/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794896002772031_latents.pt",
+      "num_frames": 4584,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794897638480060",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794897638480060/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794897638480060_latents.pt",
+      "num_frames": 6178,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794897752963211",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794897752963211/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794897752963211_latents.pt",
+      "num_frames": 4294,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794898776483014",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794898776483014/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794898776483014_latents.pt",
+      "num_frames": 3895,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794899367946213",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794899367946213/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794899367946213_latents.pt",
+      "num_frames": 3946,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794899804310513",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794899804310513/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794899804310513_latents.pt",
+      "num_frames": 4492,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794899952680934",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794899952680934/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794899952680934_latents.pt",
+      "num_frames": 4781,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794900489030590",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794900489030590/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794900489030590_latents.pt",
+      "num_frames": 4688,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794902067089348",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794902067089348/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794902067089348_latents.pt",
+      "num_frames": 4781,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794902325772506",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794902325772506/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794902325772506_latents.pt",
+      "num_frames": 4279,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794902514252604",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794902514252604/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794902514252604_latents.pt",
+      "num_frames": 3840,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794903121083896",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794903121083896/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794903121083896_latents.pt",
+      "num_frames": 6658,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794905171788136",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794905171788136/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794905171788136_latents.pt",
+      "num_frames": 3740,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794906166502920",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794906166502920/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794906166502920_latents.pt",
+      "num_frames": 3738,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794906769570932",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794906769570932/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794906769570932_latents.pt",
+      "num_frames": 6313,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794908697231384",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794908697231384/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794908697231384_latents.pt",
+      "num_frames": 4740,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794908813421645",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794908813421645/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794908813421645_latents.pt",
+      "num_frames": 5942,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794909086308084",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794909086308084/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794909086308084_latents.pt",
+      "num_frames": 4694,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794909819406242",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794909819406242/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794909819406242_latents.pt",
+      "num_frames": 4574,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794910277020122",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794910277020122/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794910277020122_latents.pt",
+      "num_frames": 3759,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794911139765059",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794911139765059/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794911139765059_latents.pt",
+      "num_frames": 5903,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794968131970996",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794968131970996/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794968131970996_latents.pt",
+      "num_frames": 5939,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794968605635283",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794968605635283/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794968605635283_latents.pt",
+      "num_frames": 4033,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794968782338898",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794968782338898/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794968782338898_latents.pt",
+      "num_frames": 3699,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794969059097810",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794969059097810/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794969059097810_latents.pt",
+      "num_frames": 4899,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794969116386379",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794969116386379/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794969116386379_latents.pt",
+      "num_frames": 6455,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794969533246560",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794969533246560/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794969533246560_latents.pt",
+      "num_frames": 4351,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794970122647332",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794970122647332/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794970122647332_latents.pt",
+      "num_frames": 3919,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794970258511796",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794970258511796/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794970258511796_latents.pt",
+      "num_frames": 4844,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794971919393475",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794971919393475/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794971919393475_latents.pt",
+      "num_frames": 4350,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794973066148386",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794973066148386/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794973066148386_latents.pt",
+      "num_frames": 3607,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794973164878898",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794973164878898/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794973164878898_latents.pt",
+      "num_frames": 5067,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794973527744590",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794973527744590/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794973527744590_latents.pt",
+      "num_frames": 4420,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794978083087172",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794978083087172/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794978083087172_latents.pt",
+      "num_frames": 3336,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794978934265767",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794978934265767/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794978934265767_latents.pt",
+      "num_frames": 4101,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794980133733853",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794980133733853/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794980133733853_latents.pt",
+      "num_frames": 3876,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794981805562965",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794981805562965/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794981805562965_latents.pt",
+      "num_frames": 5017,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794982560877716",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794982560877716/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794982560877716_latents.pt",
+      "num_frames": 4447,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794982720778477",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794982720778477/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794982720778477_latents.pt",
+      "num_frames": 3948,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794984027475223",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794984027475223/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794984027475223_latents.pt",
+      "num_frames": 4316,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794986112842752",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794986112842752/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794986112842752_latents.pt",
+      "num_frames": 3811,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794987935051875",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794987935051875/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794987935051875_latents.pt",
+      "num_frames": 4127,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794988172784965",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794988172784965/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794988172784965_latents.pt",
+      "num_frames": 5269,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794988825925734",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794988825925734/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794988825925734_latents.pt",
+      "num_frames": 3234,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794989669466274",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794989669466274/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794989669466274_latents.pt",
+      "num_frames": 5004,
+      "split": "val"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794990801782922",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794990801782922/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794990801782922_latents.pt",
+      "num_frames": 5521,
+      "split": "train"
+    },
+    {
+      "episode_id": "batch4__ChamberServiceTask_1794992298474306",
+      "h5_path": "/mnt/B01819AF18197596/ecm2027_sim_data/Roco_ChamberTask/batch4/ChamberServiceTask_1794992298474306/galbot_success.hdf5",
+      "latent_file": "/mnt/B01819AF18197596/classifier_complete_model_ecm/stage_latent_cache/batch4__ChamberServiceTask_1794992298474306_latents.pt",
+      "num_frames": 3460,
+      "split": "train"
+    }
+  ]
+}
